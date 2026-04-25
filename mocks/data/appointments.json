@@ -1,0 +1,40 @@
+{
+  "appointments": [
+    {
+      "id": "a1",
+      "patientId": "p1",
+      "patientName": "Lucas Ferreira",
+      "time": "09:00",
+      "duration": 60,
+      "status": "scheduled",
+      "programId": "prog1"
+    },
+    {
+      "id": "a2",
+      "patientId": "p2",
+      "patientName": "Sofia Martins",
+      "time": "10:30",
+      "duration": 45,
+      "status": "scheduled",
+      "programId": "prog4"
+    },
+    {
+      "id": "a3",
+      "patientId": "p3",
+      "patientName": "Gabriel Costa",
+      "time": "13:00",
+      "duration": 60,
+      "status": "scheduled",
+      "programId": "prog6"
+    },
+    {
+      "id": "a4",
+      "patientId": "p1",
+      "patientName": "Lucas Ferreira",
+      "time": "15:00",
+      "duration": 60,
+      "status": "completed",
+      "programId": "prog2"
+    }
+  ]
+}

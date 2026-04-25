@@ -1,0 +1,93 @@
+{
+  "patients": [
+    {
+      "id": "p1",
+      "name": "Lucas Ferreira",
+      "age": 7,
+      "diagnosis": "TEA Nível 2",      
+      "parentId": "u2",
+      "createdAt": "2026-04-10T09:00:00Z",
+      "programs": [
+        {
+          "id": "prog1",
+          "name": "Contato Visual",
+          "description": "Estabelecer contato visual por 3 segundos sob instrução verbal.",
+          "target": "Manter contato visual sob comando",
+          "phase": "acquisition",
+          "stimuli": ["Olha pra mim", "Me olha", "Olha aqui"]
+        },
+        {
+          "id": "prog2",
+          "name": "Imitação Motora",
+          "description": "Imitar movimentos simples do terapeuta imediatamente após demonstração.",
+          "target": "5 imitações consecutivas corretas",
+          "phase": "fluency",
+          "stimuli": ["Bater palmas", "Levantar os braços", "Bater na mesa"]
+        },
+        {
+          "id": "prog3",
+          "name": "Comunicação Funcional",
+          "description": "Usar cartões PECS para solicitar itens preferidos.",
+          "target": "Troca espontânea de 3 cartões diferentes",
+          "phase": "acquisition",
+          "stimuli": ["Biscoito", "Bola", "Tablet"]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "name": "Sofia Martins",
+      "age": 5,
+      "diagnosis": "TEA Nível 1",
+      "therapistNotes": "Alta motivação. Trabalhar habilidades sociais e jogo simbólico.",
+      "parentId": "u3",
+      "therapistId": "u1",
+      "createdAt": "2026-04-09T14:00:00Z",
+      "programs": [
+        {
+          "id": "prog4",
+          "name": "Matching de Objetos",
+          "description": "Combinar objetos idênticos em categorias.",
+          "target": "100% de acurácia em 3 sessões consecutivas",
+          "phase": "maintenance",
+          "stimuli": ["Animais", "Frutas", "Veículos"]
+        },
+        {
+          "id": "prog5",
+          "name": "Jogo Simbólico",
+          "description": "Imitar sequências de jogo com brinquedos.",
+          "target": "3 etapas de jogo sem prompt",
+          "phase": "acquisition",
+          "stimuli": ["Boneca", "Cozinha", "Carrinho"]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "name": "Gabriel Costa",
+      "age": 9,
+      "diagnosis": "TEA Nível 2",
+      "therapistNotes": "Dificuldade com transições. Usar schedules visuais.",
+      "therapistId": "u1",
+      "createdAt": "2026-04-08T10:30:00Z",
+      "programs": [
+        {
+          "id": "prog6",
+          "name": "Discriminação Visual",
+          "description": "Identificar e nomear cores, formas e tamanhos.",
+          "target": "Nomear 10 cores corretamente",
+          "phase": "generalization",
+          "stimuli": ["Vermelho", "Azul", "Verde", "Amarelo", "Roxo"]
+        },
+        {
+          "id": "prog7",
+          "name": "Habilidades de Leitura",
+          "description": "Reconhecer palavras do cotidiano.",
+          "target": "20 palavras reconhecidas",
+          "phase": "fluency",
+          "stimuli": ["Mamãe", "Papai", "Bola", "Casa", "Água"]
+        }
+      ]
+    }
+  ]
+}

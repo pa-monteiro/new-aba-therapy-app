@@ -1,0 +1,111 @@
+{
+  "sessions": [
+    {
+      "id": "s1",
+      "patientId": "p1",
+      "date": "2026-04-10",
+      "startTime": "2026-04-10T09:00:00Z",
+      "endTime": "2026-04-10T10:00:00Z",
+      "programId": "prog1",
+      "programName": "Contato Visual",
+      "therapistId": "u1",
+      "therapistName": "Dra. Ana Silva",
+      "trials": [
+        {"id": "t1", "response": "correct", "timestamp": "2026-04-10T09:05:00Z"},
+        {"id": "t2", "response": "correct", "timestamp": "2026-04-10T09:10:00Z"},
+        {"id": "t3", "response": "prompt", "timestamp": "2026-04-10T09:15:00Z"},
+        {"id": "t4", "response": "correct", "timestamp": "2026-04-10T09:20:00Z"},
+        {"id": "t5", "response": "error", "timestamp": "2026-04-10T09:25:00Z"}
+      ],
+      "notes": "Boa sessão, mantendo atenção."
+    },
+    {
+      "id": "s2",
+      "patientId": "p1",
+      "date": "2026-04-11",
+      "startTime": "2026-04-11T09:00:00Z",
+      "endTime": "2026-04-11T10:00:00Z",
+      "programId": "prog1",
+      "programName": "Contato Visual",
+      "therapistId": "u1",
+      "therapistName": "Dra. Ana Silva",
+      "trials": [
+        {"id": "t6", "response": "correct", "timestamp": "2026-04-11T09:00:00Z"},
+        {"id": "t7", "response": "correct", "timestamp": "2026-04-11T09:05:00Z"},
+        {"id": "t8", "response": "correct", "timestamp": "2026-04-11T09:10:00Z"},
+        {"id": "t9", "response": "correct", "timestamp": "2026-04-11T09:15:00Z"},
+        {"id": "t10", "response": "prompt", "timestamp": "2026-04-11T09:20:00Z"}
+      ],
+      "notes": "Evolução positiva."
+    },
+    {
+      "id": "s3",
+      "patientId": "p1",
+      "date": "2026-04-12",
+      "startTime": "2026-04-12T09:00:00Z",
+      "programId": "prog2",
+      "programName": "Imitação Motora",
+      "therapistId": "u1",
+      "therapistName": "Dra. Ana Silva",
+      "trials": [
+        {"id": "t11", "response": "correct", "timestamp": "2026-04-12T09:00:00Z"},
+        {"id": "t12", "response": "prompt", "timestamp": "2026-04-12T09:05:00Z"},
+        {"id": "t13", "response": "correct", "timestamp": "2026-04-12T09:10:00Z"}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "s4",
+      "patientId": "p2",
+      "date": "2026-04-10",
+      "startTime": "2026-04-10T10:30:00Z",
+      "programId": "prog4",
+      "programName": "Matching de Objetos",
+      "therapistId": "u1",
+      "therapistName": "Dra. Ana Silva",
+      "trials": [
+        {"id": "t14", "response": "correct", "timestamp": "2026-04-10T10:30:00Z"},
+        {"id": "t15", "response": "correct", "timestamp": "2026-04-10T10:35:00Z"},
+        {"id": "t16", "response": "correct", "timestamp": "2026-04-10T10:40:00Z"},
+        {"id": "t17", "response": "correct", "timestamp": "2026-04-10T10:45:00Z"},
+        {"id": "t18", "response": "correct", "timestamp": "2026-04-10T10:50:00Z"}
+      ],
+      "notes": "100% de acurácia."
+    },
+    {
+      "id": "s5",
+      "patientId": "p2",
+      "date": "2026-04-11",
+      "startTime": "2026-04-11T10:30:00Z",
+      "programId": "prog4",
+      "programName": "Matching de Objetos",
+      "therapistId": "u1",
+      "therapistName": "Dra. Ana Silva",
+      "trials": [
+        {"id": "t19", "response": "correct", "timestamp": "2026-04-11T10:30:00Z"},
+        {"id": "t20", "response": "correct", "timestamp": "2026-04-11T10:35:00Z"},
+        {"id": "t21", "response": "correct", "timestamp": "2026-04-11T10:40:00Z"},
+        {"id": "t22", "response": "correct", "timestamp": "2026-04-11T10:45:00Z"},
+        {"id": "t23", "response": "correct", "timestamp": "2026-04-11T10:50:00Z"}
+      ],
+      "notes": "Manteve 100%."
+    },
+    {
+      "id": "s6",
+      "patientId": "p3",
+      "date": "2026-04-11",
+      "startTime": "2026-04-11T13:00:00Z",
+      "programId": "prog6",
+      "programName": "Discriminação Visual",
+      "therapistId": "u1",
+      "therapistName": "Dra. Ana Silva",
+      "trials": [
+        {"id": "t24", "response": "correct", "timestamp": "2026-04-11T13:00:00Z"},
+        {"id": "t25", "response": "error", "timestamp": "2026-04-11T13:05:00Z"},
+        {"id": "t26", "response": "prompt", "timestamp": "2026-04-11T13:10:00Z"},
+        {"id": "t27", "response": "correct", "timestamp": "2026-04-11T13:15:00Z"}
+      ],
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Joana Martins",
+      "email": "a@e.com",
+      "role": "therapist",
+      "patientIds": ["p1", "p2", "p3"]
+    },
+    {
+      "id": "u2",
+      "name": "Carlos Ferreira",
+      "email": "carlos@email.com",
+      "role": "parent",
+      "patientIds": ["p1"]
+    },
+    {
+      "id": "u3",
+      "name": "Maria Martins",
+      "email": "maria@email.com",
+      "role": "parent",
+      "patientIds": ["p2"]
+    },
+    {
+      "id": "u4",
+      "name": "Supervisora Beatriz",
+      "email": "s@email.com",
+      "role": "supervisor",
+      "patientIds": []
+    }
+  ]
+}
